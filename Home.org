@@ -1,1 +1,1 @@
-Welcome to the lambda.ml wiki!
+Here's the [[file:/lambda.pdf][pdf]] for the litterate program.
