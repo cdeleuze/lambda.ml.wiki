@@ -1,1 +1,1 @@
-Here's the [[file:/lambda.pdf][pdf]] for the litterate program.
+Here's the [[file:/lambda.pdf][pdf]] for the literate program.
